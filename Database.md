@@ -67,20 +67,13 @@
  - Email *Different from school email* (VARCHAR)
  - Phone Number (INT NULL)
  - Date Left/Graduated (DATE)
-### Achievements
+### Achievements/Recognition
 > This table will contain achievements of users that will be given by the E-Board
  - Member (Foreign Key with Users Table)
  - Achievement Title (VARCHAR)
  - Achievement Description (VARCHAR)
  - Date Given (DATE)
  - Given By (Foreign Key with Users Table *E-Board*)
-### Recognition
-> This table will contain recognition of users that will be given by the E-Board
- - Member (Foreign Key with Users Table)
- - Recognition Title (VARCHAR)
- - Recognition Description (VARCHAR)
- - Date Given (DATE)
- - Given By (Foreign Key with Users Table *E-Board*) 
 ### Member Skills
 > This table will contain skills of members within the club
  - Member (Foreign Key with Users Table)
@@ -109,24 +102,15 @@
  - Issue Progress (VARCHAR)
 ### Attendance
 > This table will track attendance of people in the club
-### Suggestions
+ - Member Name (Foreign Key with Users)
+ - Meeting (Foreign Key with Meeting table)
+ - Attended (Boolean)
+ - Club (Foreign Key with Club Table)
+ - Meetings Missed (INT)
+### Suggestions/Feedback/Recommendations
 > This table will contain suggestions from members within the club
  - Suggestion Title (VARCHAR)
  - Suggestion Description (VARCHAR)
- - Created By (VARCHAR DEFAULT NULL)
- - Date Created (DATE)
- - Checked (BOOLEAN)
-### Feedback
-> This table will contain feedback from members within the club
- - Feedback Title (VARCHAR)
- - Feedback Description (VARCHAR)
- - Created By (VARCHAR DEFAULT NULL)
- - Date Created (DATE)
- - Checked (BOOLEAN)
-### Recommendations
-> This table will contain recommendations from members within the club
- - Feedback Title (VARCHAR)
- - Feedback Description (VARCHAR)
  - Created By (VARCHAR DEFAULT NULL)
  - Date Created (DATE)
  - Checked (BOOLEAN)
