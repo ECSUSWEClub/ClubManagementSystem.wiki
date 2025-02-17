@@ -38,3 +38,41 @@
 - Track Upcoming Expenses
   - Add/Edit Recurring Subscriptions
   - System alerts if budget exceeds limits
+
+## Public Relations Officer Flow
+- Create & Manage Events
+  - Use Event Management Dashboard to create events
+  - Set date, location, description, and attach relevant materials
+- Send Event Notifications
+  - Use Email System to notify members of special events
+  - Manage Club Surveys
+- Create & distribute surveys → Collect & analyze responses
+  - Review Club Feedback
+  - Monitor member feedback & suggestions
+
+## General Body Flow
+- View Club Events & Location
+  - Check Events Page for upcoming meetings
+  - View Club Location & Schedule Page
+- Access Resources & Documentation
+  - Browse Documentation & Tutorials Page
+- Manage Personal Skills & Interests
+  - Update Skills & Interests Page
+- Submit Feedback & Ideas
+  - Use Suggestions Page (anonymous or named submission)
+- Check-In for Meetings
+  - Use Meeting Check-In System
+- Track Current Tasks (If implemented)
+  - View task assignments (if applicable)
+
+## Public Pages (Accessible to All)
+- Login System
+  - Allows members to sign in
+- Club Overview Page
+  - Displays current projects, club mission, goals
+- Achievements & Recognition Page
+  - Showcases top contributors & club accomplishments
+- Club Alumni Page
+  - Provides a way to connect with alumni
+- PacMan Game (For Fun!)
+  - Interactive game featuring E-Board faces
