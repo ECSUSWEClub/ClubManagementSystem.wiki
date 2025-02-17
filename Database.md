@@ -152,3 +152,7 @@
  - Question Type (VARCHAR/CHOICE)
 ### Meeting
 > This table will contain info on meetings based on when it was held, where, and how many were in attendance.
+ - Meeting Date (DATE)
+ - Present (INT)
+ - Absent (INT)
+ - Club (Foreign Key with Club)
