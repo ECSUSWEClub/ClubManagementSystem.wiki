@@ -1,4 +1,4 @@
-# Five Main Aspects:
+# Six Main Aspects:
 
 ## President and Vice-President:
 - In this section of the application, we want to have services that pertain to the president and vice-president roles. A few things we want is an admin page. 
