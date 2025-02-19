@@ -1,3 +1,6 @@
+## HTML Colors
+https://www.easternct.edu/branding/index.html
+
 ## Example Template:
 ![image](https://github.com/user-attachments/assets/53ae653c-851d-45c8-b486-d3dd89c215db)
 
